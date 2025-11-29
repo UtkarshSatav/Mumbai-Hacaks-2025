@@ -1,6 +1,0 @@
-node_modules/
-.env
-firebase-credentials.json
-uploads/
-*.log
-.DS_Store
